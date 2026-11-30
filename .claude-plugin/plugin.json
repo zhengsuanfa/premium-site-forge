@@ -1,0 +1,10 @@
+{
+  "name": "premium-site-forge",
+  "version": "1.0.0",
+  "description": "One sentence → an Awwwards-grade tech website. Research, 4 directions, Codex mockups, build, browser QA.",
+  "author": { "name": "zhengsuanfa" },
+  "homepage": "https://github.com/zhengsuanfa/premium-site-forge",
+  "repository": "https://github.com/zhengsuanfa/premium-site-forge",
+  "license": "MIT",
+  "keywords": ["landing-page", "website", "design", "webgl", "motion", "codex", "skill"]
+}

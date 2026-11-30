@@ -1,0 +1,12 @@
+{
+  "name": "premium-site-forge",
+  "owner": { "name": "zhengsuanfa" },
+  "description": "Agent skills for building premium, motion-rich websites from a one-line brief.",
+  "plugins": [
+    {
+      "name": "premium-site-forge",
+      "source": "./",
+      "description": "One sentence → an Awwwards-grade tech website. Research, 4 directions, Codex mockups, build, browser QA."
+    }
+  ]
+}
